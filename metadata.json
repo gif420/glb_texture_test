@@ -1,0 +1,5 @@
+{
+  "name": "TexGlider",
+  "description": "A seamless 3D model viewer and texture applicator. Drag and drop GLB files and JPEG textures to instantly visualize and export your creations.",
+  "requestFramePermissions": []
+}
